@@ -1,5 +1,8 @@
 # Proof of Concept for Privacy-Preserving e-ID
 
+> [!WARNING]
+> This repository has been archived. It is read-only and no longer maintained.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23694674.svg)](https://doi.org/10.5281/zenodo.23694674)
 
 This repository contains three Proof-of-Concepts (PoC) on
